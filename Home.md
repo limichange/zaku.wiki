@@ -10,3 +10,10 @@ Welcome to the zaku wiki!
 - [Quark-h5](https://juejin.im/post/5dc81428e51d4523632ee793)
 - [constraint-layout-visual-design-editor-hell](https://github.com/xitu/gold-miner/blob/master/TODO/constraint-layout-visual-design-editor-hell.md)
 - [Panel-Magic](https://github.com/Ricbet/panel-magic)
+
+## visual tool
+
+- [totaljs](https://flow.totaljs.com/#main)
+- [bpmn.io](https://bpmn.io/toolkit/bpmn-js/)
+- [jointjs](https://www.jointjs.com/)
+- [retejs](https://github.com/retejs/rete)
